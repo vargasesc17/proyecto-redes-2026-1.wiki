@@ -26,16 +26,17 @@ Teniendo en cuenta la división de los empleados, los servidores y dispositivos 
 
  Zona | Dirección de red | Prefijo | Hosts libres | Rango de IPs usable | Gateway | Broadcast |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| VLAN_ING | 192.168.10.0 | /19 | 8192 | 192.168.10.2 - 192.168.31.254 | 192.168.10.1 | 192.168.31.255 |
-| VLAN_OPS | 192.168.32.0 | /20 | 4096 | 192.168.32.2 - 192.168.47.254 | 192.168.32.1 | 192.168.47.255 |
-| VLAN_CORPS | 192.168.48.0 | /21 | 2048 | 192.168.48.2 - 192.168.55.254 | 192.168.48.1 | 192.168.55.255 |
-| VLAN_SEC | 192.168.56.0 | /21 | 2048 | 192.168.56.2 - 192.168.63.254 | 192.168.56.1 | 192.168.63.255 |
-| VLAN_RD | 192.168.63.0 | /22 | 1024 | 192.168.63.2 - 192.168.66.254 | 192.168.63.1 | 192.168.66.255 |
-| MANAGEMENT | 192.168.67.0 | /23 | 512 | 192.168.67.2 - 192.168.68.254 | 192.168.67.1 | 192.168.68.255 |
-| INTER_SERVERS | 192.168.69.0 | /27 | 32 | 192.168.69.2 - 192.168.69.31 | 192.168.69.1 | 192.168.69.32 |
-| DMZ_PUBLIC | 192.168.69.33 | /29 | 7 | 192.168.69.35 - 192.168.69.39 | 192.168.69.34 | 192.168.69.40 |
-| TRANSIT_1 | 192.168.69.41 | /29 | 7 | 192.168.69.43 - 192.168.69.47 | 192.168.69.42 | 192.168.69.48 |
-| TRANSIT_2 | 192.168.69.49 | /29 | 7 | 192.168.69.51 - 192.168.69.55 | 192.168.69.50 | 192.168.69.56 |
+| VLAN_ING | 192.168.10.0 | /19 | 8190 | 192.168.10.2 - 192.168.31.254 | 192.168.10.1 | 192.168.31.255 |
+| VLAN_OPS | 192.168.32.0 | /20 | 4094 | 192.168.32.2 - 192.168.47.254 | 192.168.32.1 | 192.168.47.255 |
+| VLAN_CORPS | 192.168.48.0 | /21 | 2046 | 192.168.48.2 - 192.168.55.254 | 192.168.48.1 | 192.168.55.255 |
+| VLAN_SEC | 192.168.56.0 | /21 | 2046 | 192.168.56.2 - 192.168.63.254 | 192.168.56.1 | 192.168.63.255 |
+| VLAN_RD | 192.168.64.0 | /22 | 1022 | 192.168.64.2 - 192.168.67.254 | 192.168.64.1 | 192.168.67.255 |
+| MANAGEMENT | 192.168.68.0 | /23 | 510 | 192.168.68.2 - 192.168.69.254 | 192.168.68.1 | 192.168.69.255 |
+| INTER_SERVERS | 192.168.70.0 | /27 | 30 | 192.168.70.2 - 192.168.70.30 | 192.168.70.1 | 192.168.70.31 |
+| DMZ_PUBLIC | 192.168.70.32 | /29 | 6 | 192.168.70.34 - 192.168.70.38 | 192.168.70.33 | 192.168.70.39 |
+| TRANSIT_0 | 192.168.70.40 | /30 | 2 | 192.168.70.41 - 192.168.70.42 | 192.168.70.41 | 192.168.70.43 |
+| TRANSIT_1 | 192.168.70.44 | /30 | 2 | 192.168.70.45 - 192.168.70.46 | 192.168.70.45 | 192.168.70.47 |
+| TRANSIT_2 | 192.168.70.48 | /30 | 2 | 192.168.70.49 - 192.168.70.50 | 192.168.70.49 | 192.168.70.51 |
 
 
 ### Descripción de la segmentación
@@ -47,13 +48,19 @@ Teniendo en cuenta la división de los empleados, los servidores y dispositivos 
   - _VLAN_SEC:_ Sección importante en la empresa, va a estar monitoreando constantemente el estado de la red. Aquí también se incluye el grupo de soporte técnico.
   - _VLAN_RD:_ Subred que garantiza que la empresa se empape de nuevas tecnologías sin afectar a la red principal.
 
+Ahora, es importante recalcar que estas subredes son demasiado grandes, por lo que para un caso real probablemente también sea necesario hacer un subnetting de cada departamento, especialmente los de Ingeniería, Operaciones y Administración y Finanzas. Pero para efectos de este proyecto, se deja así. 
+
 2. **Management**: Es una subred importante ya que va a ser mediante la cual se puedan monitorear los switches, routers y servidores en caso de que la red general esté fallando por problemas técnicos. A esta subred se le van a asignar las IPS a cada switch (distribución, core, acceso), al Firewall, al router ISP e interfaces de los servidores. Exclusiva para administradores.
 
 3. **Servidores Internos**: O como se ve en la tabla, _INTER_SERVERS_, es la subred mediante la cual se le van a asignar IPs a cada servidor en el ecosistema de la red interna, a los que no se les puede acceder mediante Internet.
 
 4. **DMZ**: Subred especial que va a definir las IPs para los servidores de la empresa que van a estar expuestos al Internet.
 
-5. **Transit**: Estas dos subredes son
+5. **Transit**: Estas tres subredes son de tránsito, es decir, subredes pequeñas para unir los 2 switches de capa 3 y el Firewall.
+  - _TRANSIT_0:_ Conecta al Firewall con el Core Switch 1.
+  - _TRANSIT_1:_ Conecta al Firewall con el Core Switch 2.
+  - _TRANSIT_2:_ Conecta los dos switches entre sí.
+
 
  
 
