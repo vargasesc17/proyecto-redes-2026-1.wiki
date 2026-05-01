@@ -4,10 +4,40 @@ A continuación, se van a mencionar todos los equipos y servidores junto con su 
 
 ### Firewall
 
+- Fortigate 600f
+
 ### DMZ
+
+- Switch DMZ
+
+- Servidor DNS
+
+- Servidor Web
+
+- Proxy Inverso
+
+### Core
+
+- Switches capa 3
 
 ### Switches de Distribución
 
+- Switches capa 2
+
 ### Servidores Internos
 
+- Servidor Base de Datos
+
+- Servidor de Archivos
+
+- Controlador de Dominio
+
+- Servidor Antivirus
+
+- Servidor DNS
+
 ### Empleados
+
+- Switches de Acceso
+
+- PCs
