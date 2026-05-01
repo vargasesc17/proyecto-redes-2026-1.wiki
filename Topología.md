@@ -9,5 +9,5 @@ Para la topología de red, se utilizó el Modelo Jerárquico de 3 capas de Cisco
 A continuación, se van a presentar las zonas más importantes de la red.
 
 ## 📸 Imagen de la topología
-![Topología-IMG](f1-propuesta-arquitectura/imgs/prueba-topologia.png)
+![Topología-IMG](imgs/prueba-topologia.png)
 
