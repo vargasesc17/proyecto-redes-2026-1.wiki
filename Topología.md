@@ -47,4 +47,13 @@ La **Zona de Empleados** está compuesta por los dispositivos de los empleados a
 
 ## Tipos de Conexiones
 
+- **Cobre Cat 6a:** Utilizado para conectar tres zonas de la red.
+  - Switch DMZ a los servidores de la DMZ.
+  - Switches de distribución de la zona de empleados a los PCs de los empleados.
+  - Firewall con el router ISP.
+
+- **Fibra Óptica:** Para garantizar mayor velocidad y rendimiento en la conexión.
+  - Interconexión entre los 2 switches del núcleo.
+  - Switches de distribución a los servidores internos de la empresa.
+  - Switches del núcleo con el Firewall.
 
