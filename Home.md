@@ -19,4 +19,4 @@ resultados de forma clara, concisa y profesional ante el Gerente de TI.
 ## Estructura del Documento
 1️⃣ Propuesta de arquitectura y direccionamiento IP
 - [Topología de Red](wiki/Topología)
-- [Esquema de Direccionamiento IP](wiki/
+- [Esquema de Direccionamiento IP](wiki/Subnetting-y-Direcciones-IP)
