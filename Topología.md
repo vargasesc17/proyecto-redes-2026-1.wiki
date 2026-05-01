@@ -45,4 +45,6 @@ La red ha sido diseñada bajo el modelo jerárquico de tres capas (Núcleo, Dist
 
 La **Zona de Empleados** está compuesta por los dispositivos de los empleados a los cuales va a llegar la información del tráfico de datos, la cual está segmentada mediante VLSM para garantizar mayor orden en el manejo de los posibles 12000 empleados que la empresa va a tener. Se dividió mediante VLANs, cada una con su propia función dentro de la empresa. Es aquí donde se van a aplicar las políticas de red, en cuanto a temas como el acceso a Internet y permisos dentro del dispositivo, dependiendo del rol que el usuario tenga.
 
+## Tipos de Conexiones
+
 
