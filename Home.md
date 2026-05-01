@@ -15,3 +15,5 @@ Es por eso que el equipo de ingeniería debe diseñar, proponer e implementar un
 - Aplicar políticas de seguridad perimetral.
 - Evaluar  el  funcionamiento  de  la  infraestructura  implementada  con  juicio  de  ingeniería  y  presentar  los 
 resultados de forma clara, concisa y profesional ante el Gerente de TI.
+
+## Estructura del Documento
