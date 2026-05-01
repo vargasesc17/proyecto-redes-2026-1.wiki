@@ -10,6 +10,6 @@ A continuación, se van a presentar las zonas más importantes de la red.
 
 ## 📸 Imagen de la topología
 as
-<img width="1331" height="861" alt="topologia-mejor" src="https://github.com/user-attachments/assets/c58a3c64-360c-4162-b5c8-b5a42f4ed5f8" />
+<img width="1000" height="861" alt="topologia-mejor" src="https://github.com/user-attachments/assets/c58a3c64-360c-4162-b5c8-b5a42f4ed5f8" />
 
 
