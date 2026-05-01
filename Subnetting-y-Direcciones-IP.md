@@ -40,14 +40,20 @@ Teniendo en cuenta la división de los empleados, los servidores y dispositivos 
 
 ### Descripción de la segmentación
 
-- **Zona LAN de Empleados:** Es la zona más grande de toda la red, ya que alberga los posibles 12000 empleados que la empresa tendrá algún día. Para facilitar el manejo del tráfico, se dividió en 5 VLANs principales.
+1.  **Zona LAN de Empleados:** Es la zona más grande de toda la red, ya que alberga los posibles 12000 empleados que la empresa tendrá algún día. Para facilitar el manejo del tráfico, se dividió en 5 VLANs principales.
   - _VLAN_ING:_ Es la subred más grande de toda la empresa, constituyendo casi la mitad de todos los empleados.
   - _VLAN_OPS:_ Sección importante que garantiza que la empresa siga creciendo en ventas y demás. Con mayor flujo a DMZ e Internet.
   - _VLAN_CORPS:_ Subred donde se manejan los empleados de Administración, Finanzas y Recursos Humanos.
   - _VLAN_SEC:_ Sección importante en la empresa, va a estar monitoreando constantemente el estado de la red. Aquí también se incluye el grupo de soporte técnico.
   - _VLAN_RD:_ Subred que garantiza que la empresa se empape de nuevas tecnologías sin afectar a la red principal.
 
--- **
+2. **Management**: Es una subred importante ya que va a ser mediante la cual se puedan monitorear los switches, routers y servidores en caso de que la red general esté fallando por problemas técnicos. A esta subred se le van a asignar las IPS a cada switch (distribución, core, acceso), al Firewall, al router ISP e interfaces de los servidores. Exclusiva para administradores.
+
+3. **Servidores Internos**: O como se ve en la tabla, _INTER_SERVERS_, es la subred mediante la cual se le van a asignar IPs a cada servidor en el ecosistema de la red interna, a los que no se les puede acceder mediante Internet.
+
+4. **DMZ**: Subred especial que va a definir las IPs para los servidores de la empresa que van a estar expuestos al Internet.
+
+5. **Transit**: Estas dos subredes son
 
  
 
