@@ -8,17 +8,19 @@ A continuación, se van a mencionar todos los equipos y servidores junto con su 
 
 ### Firewall
 
-- **FortiGate 600F:** Es un Firewall NGFW (Firewall de siguiente generación) que provee una protección ante amenazas de 7 Gbps. Tiene 4 puertos de 10G, para poder conectar posteriormente hacia la DMZ y los switches del núcleo. Tiene SD-WAN de forma nativa, permitiendo manejar los enlaces de Internet de forma automática.
+- **FortiGate 600F:** Es un Firewall NGFW (Firewall de siguiente generación) que provee una protección ante amenazas de 7 Gbps. Tiene 4 puertos de 10G, para poder conectar posteriormente hacia la DMZ y los switches del núcleo. Tiene SD-WAN de forma nativa, permitiendo manejar los enlaces de Internet de forma automática. Se va a encargar de inspeccionar los paquetes entrantes y hacer también la función de router y control de acceso requeridos en el R1.
 
 ### DMZ
 
-- Switch DMZ
+- **FortiSwitch 148F:** Con la implementación del FortiGate, ambos dispositivos se pueden gestionar mediante FortiLink. Esto hace que el Firewall vea los puertos del switch como interfaces, generando mayor velocidad en bloqueos cuando sea necesario. Empieza con 1Gbps de velocidad, pero se puede actualizar hasta 10Gbps para conectar con el Firewall. 
 
-- Servidor DNS
+- **Servidor DNS:** De carácter externo, su SO va a ser **Red Hat Enterprise Linux (RHEL)**, y con servicio **BIND9**, para obtener gran escalabilidad y seguridad con SELinux (Linux con gran seguridad, implementa Control de Acceso Obligatorio), y con BIND se obtiene control sobre zonas y registros. 
 
-- Servidor Web
+- **Servidor Web:** Va a funcionar con **Ubuntu Server 24.04 LTS**, y con servicio **Nginx**, para de esta manera tener seguridad, compatibilidad y escalabilidad con diversos hardwares y softwares. Se puede gestionar de manera remota mediante _SSH_, para así optimizar recursos y administrar el Nginx. Se pueden manejar miles de conexiones con poco uso de la RAM.
 
-- Proxy Inverso
+- **Proxy Inverso:** Se va a usar **Debian 12** y **Nginx**, para poder obtener un alto rendimiento, seguridad y poco consumo de recursos a la hora de ejecución. Puede soportar de manera nativa SSL o TLS (HTTPS), y muy bueno para redirigir el tráfico a aplicaciones internas, como en el caso de esta red, para ocultar la identidad de los servidores de origen y distribuir el tráfico de la información para prevenir sobrecargas en el sistema.
+
+- **Servidor FTP:** Para el SFTP, se va a utilizar **Ubuntu Server 24.04 LTS** y OpenSSH para SFTP, para garantizar seguridad y fiabilidad a la hora de que clientes externos compartan archivos a la empresa. SFTP utiliza SSH para cifrar los datos, garantizando la seguridad en el tráfico y en el servidor. Es fácil configurar SFTP en el servidor con Ubuntu, permitiendo gestionar usuarios y restringir directorios fácilmente.
 
 ### Core
 
