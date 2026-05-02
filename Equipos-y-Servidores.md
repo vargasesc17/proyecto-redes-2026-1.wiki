@@ -20,7 +20,7 @@ A continuación, se van a mencionar todos los equipos y servidores junto con su 
 
 - **Proxy Inverso:** Se va a usar **Debian 12** y **Nginx**, para poder obtener un alto rendimiento, seguridad y poco consumo de recursos a la hora de ejecución. Puede soportar de manera nativa SSL o TLS (HTTPS), y muy bueno para redirigir el tráfico a aplicaciones internas, como en el caso de esta red, para ocultar la identidad de los servidores de origen y distribuir el tráfico de la información para prevenir sobrecargas en el sistema.
 
-- **Servidor FTP:** Para el SFTP, se va a utilizar **Ubuntu Server 24.04 LTS** y OpenSSH para SFTP, para garantizar seguridad y fiabilidad a la hora de que clientes externos compartan archivos a la empresa. SFTP utiliza SSH para cifrar los datos, garantizando la seguridad en el tráfico y en el servidor. Es fácil configurar SFTP en el servidor con Ubuntu, permitiendo gestionar usuarios y restringir directorios fácilmente.
+- **Servidor FTP:** Para el SFTP, se va a utilizar **Ubuntu Server 24.04 LTS** y **OpenSSH** para SFTP, para garantizar seguridad y fiabilidad a la hora de que clientes externos compartan archivos a la empresa. SFTP utiliza SSH para cifrar los datos, garantizando la seguridad en el tráfico y en el servidor. Es fácil configurar SFTP en el servidor con Ubuntu, permitiendo gestionar usuarios y restringir directorios fácilmente.
 
 ### Core
 
@@ -28,7 +28,7 @@ A continuación, se van a mencionar todos los equipos y servidores junto con su 
 
 ### Switches de Distribución
 
-- Switches capa 2
+- **Fortiswitch 424E:** Es un switch de capa 2 y 3, tiene 24 puertos de Gigabit Ethernet y 4 enlaces ascendentes o _uplinks_ de 10G, permitiendo así que los servidores no se encuentren con cuellos de botella al consultar la información necesaria. Se integra fácilmente con los switches del Core y el Firewall, siendo seguro y escalable también.
 
 ### Servidores Internos
 
