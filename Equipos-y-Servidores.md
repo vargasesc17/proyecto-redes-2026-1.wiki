@@ -44,6 +44,6 @@ A continuación, se van a mencionar todos los equipos y servidores junto con su 
 
 ### Empleados
 
-- **Switches de Acceso**
+- **Switches de Acceso:** Se van a utilizar los **FortiSwitch 148F-POE**. El POE (Power over Ethernet) significa que se pueden alimentar varios dispositivos y servicios sin necesidad de enchufar adicionalmente, tales como cámaras de seguridad o puntos de acceso de Wi-Fi. Además, tiene _Port Security_, o seguridad en los puertos, para gestionar las conexiones de dispositivos. Finalmente, tiene _uplinks_ de 10G, para conectarlos a los switches de distribución mediante cables de cobre. Es importante recalcar que en la empresa real, se van a necesitar cientos de ellos para manejar de manera adecuada todo el tráfico de red que van a generar los 12000 empleados proyectados.
 
-- PCs
+- **PCs:** Yendo más allá del hardware de la computadora (marca, modelo, etc.), todos los PCs de los empleados van a tener de SO **Windows 11 Pro**, con varias restricciones (como se ve en el R5), a excepción de los empleados de TI y Ciberseguridad, los cuales van a tener mayores permisos para poder gestionar instalaciones de software y los dispositivos de red en caso de ser necesario. Como principales servicios, se van a tener _Agentes de Dominio_ vinculado al AD que se configuró en los servidores internos, _Endpoint Protection_, que es el Antivirus para los PCs, y protocolos como _RDP_ para el trabajo remoto o _SSH_ para gestionar de forma remota dispositivos.
