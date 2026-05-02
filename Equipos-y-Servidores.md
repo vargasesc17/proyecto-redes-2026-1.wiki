@@ -4,11 +4,11 @@ A continuación, se van a mencionar todos los equipos y servidores junto con su 
 
 ### Routers ISP
 
-- router tal
+- **Cisco ASR 1001-X:** Router de Cisco con conexión Ethernet, con 6 puertos y ancho de banda que va desde 2.5G a 20G. Tiene como protocolos de seguridad WPA2-Enterprise, WPA2-PSK, garantizando de esta manera una efectiva entrega de servicios al Firewall.
 
 ### Firewall
 
-- Fortigate 600f
+- **FortiGate 600F:** Es un Firewall NGFW (Firewall de siguiente generación) que provee una protección ante amenazas de 7 Gbps. Tiene 4 puertos de 10G, para poder conectar posteriormente hacia la DMZ y los switches del núcleo. Tiene SD-WAN de forma nativa, permitiendo manejar los enlaces de Internet de forma automática.
 
 ### DMZ
 
