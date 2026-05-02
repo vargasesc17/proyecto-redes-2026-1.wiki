@@ -23,4 +23,4 @@ resultados de forma clara, concisa y profesional ante el Gerente de TI.
 - [Esquema de Direccionamiento IP](wiki/Subnetting-y-Direcciones-IP)
 - [Equipos y Servidores de la Red](wiki/Equipos-y-Servidores)
 
-❗️Uso de IA para el proyecto
+❗️Aquí puede ver el [Uso de IA](wiki/Uso-de-Inteligencia-Artificial) en el proyecto
