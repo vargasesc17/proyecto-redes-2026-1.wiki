@@ -32,18 +32,18 @@ A continuación, se van a mencionar todos los equipos y servidores junto con su 
 
 ### Servidores Internos
 
-- Servidor Base de Datos
+- **Servidor Base de Datos:** Se va a utilizar **Ubuntu Server 24.04 LTS** y **PostgreSQL** para gestionar toda la base de datos de la empresa, al ser flexible y robusta a nivel empresarial. Además, es gratuita, de alto rendimiento y fácilmente escalable. 
 
-- Servidor de Archivos
+- **Servidor de Archivos:** Se va a utilizar **Windows Server 2022** y **DFS (Distributed File System) para organizar las carpetas de todos los departamentos de forma organizada y accesible. Se pueden replicar datos en caso de que un disco falle, para que la información sea duradera.
 
-- Controlador de Dominio
+- **Controlador de Dominio:** Se va a utilizar **Windows Server 2022** junto con **AD DS (Active Directory Domain Services)**. Este es el pilar para gestionar los permisos de los 12000 empleados, al permitir manejar de manera centralizada todos los usuarios, los dispositivos y los recursos de la red, habilitando autenticación segura y acceso remoto. Se pueden aplicar **GPOs**, o políticas de grupo, para gestionar de manera adecuada todos los departamentos en la empresa.
 
-- Servidor Antivirus
+- **Servidor Antivirus:** Utilización de **Windows Server 2022** y **Kaspersky Security Center**, para gestionar de manera centralizada la seguridad de las PCs de todos los empleados.
 
-- Servidor DNS
+- **Servidor DNS:** De carácter interno, se va a utilizar **Windows Server 2022** junto con AD y **DNS Server**, se va a utilizar para que los empleados puedan acceder a los recursos internos de la empresa de forma sencilla y efectiva.
 
 ### Empleados
 
-- Switches de Acceso
+- **Switches de Acceso**
 
 - PCs
