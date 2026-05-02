@@ -24,7 +24,7 @@ A continuación, se van a mencionar todos los equipos y servidores junto con su 
 
 ### Core
 
-- Switches capa 3
+- **Fortiswitch 1048E (2):** Deben ser switches multicapa, con alta velocidad y capacidad de conmutar datos. Estos dispositivos tienen puertos de 10G hasta 100G, permitiendo así que el enlace con el Firewall sea de 20G y entre ellos sea de 40G hasta las 100G, según sea necesario. Tienen gran capacidad de switching, por lo que no se van a congestionar los datos aun cuando haya alto tráfico de red. Estos se pueden rutear de manera estática o con OSPF, el cual es un protocolo para enrutar de manera dinámica y rápida.
 
 ### Switches de Distribución
 
