@@ -9,7 +9,7 @@ Para la topología de red, se utilizó el Modelo Jerárquico de 3 capas de Cisco
 A continuación, se van a presentar las zonas más importantes de la red.
 
 ## 📸 Imagen de la topología
-<img width="700" alt="topologia-mejor" src="https://github.com/user-attachments/assets/ff6485aa-c5b0-4d0e-837a-26b67fc7a7af" />
+<img width="700" alt="topologia-mejor" src="https://github.com/user-attachments/assets/1b3693cd-cb53-46c4-b370-aeda1e9e99d9" />
 
 
 Realizado en draw.io
@@ -38,7 +38,6 @@ La red ha sido diseñada bajo el modelo jerárquico de tres capas (Núcleo, Dist
 - **Zona de los Servidores Internos de la Empresa**: Proveen servicios importantes de la infraestructura. Esta zona de la red no puede ser accesible desde Internet por cuestiones de seguridad. 
   - _Servidor de Base de Datos_, almacena datos de la empresa.
   - _Controlador de Dominio_, mediante el cual se van a manejar los permisos de los empleados de acuerdo a sus roles. 
-  - _Servidor Antivirus_, provee seguridad a la red interna.
   - _Servidor DNS interno_ de la empresa, el cual va a conocer las IPs de los empleados dentro de la empresa.
   - _Servidor de Archivos_, almacenamiento de archivos. 
 
