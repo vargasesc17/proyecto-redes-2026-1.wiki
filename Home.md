@@ -23,6 +23,22 @@ resultados de forma clara, concisa y profesional ante el Gerente de TI.
 - [Esquema de Direccionamiento IP](wiki/Subnetting-y-Direcciones-IP)
 - [Equipos y Servidores de la Red](wiki/Equipos-y-Servidores)
 
+2️⃣ Virtualización de la Red
+- [Firewall]
+- DMZ
+- Servidores Internos
+- Empleados
+
+3️⃣ Preguntas Guía
+
+4️⃣ Resultados y Análisis
+
+5️⃣ Retos y Soluciones
+
+6️⃣ Conclusiones y Recomendaciones
+
+7️⃣ Referencias Bibliográficas
+
 ## Inteligencia Artificial
 
 ❗️Aquí puede ver el [Uso de IA](wiki/Uso-de-Inteligencia-Artificial) en el proyecto
