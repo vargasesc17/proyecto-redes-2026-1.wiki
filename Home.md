@@ -29,7 +29,7 @@ resultados de forma clara, concisa y profesional ante el Gerente de TI.
 - [Servidores Internos](wiki/Servidores-Internos)
 - [Zona de Empleados](wiki/Zona-de-Empleados)
 
-3️⃣ Preguntas Guía
+3️⃣ [Preguntas Guía](wiki/Preguntas-Guía)
 
 4️⃣ Resultados y Análisis
 
