@@ -1,4 +1,4 @@
-# Entorno de virtualización
+## Entorno de virtualización
 
 Para la implementación del firewall se utilizó VirtualBox como hipervisor principal. La elección de VirtualBox se justifica por ser una herramienta gratuita, multiplataforma y con soporte adecuado para sistemas operativos BSD, sobre el cual corre pfSense (FreeBSD).
 
