@@ -13,3 +13,10 @@ Se utilizó **Gemini** para investigar acerca de topologías usadas en empresas 
 Se utilizó **Claude** para obtener con mayor criterio los servicios y funcionalidades de cada dispositivo de la topología propuesta. 
 
 [Link del chat](https://claude.ai/share/7c0d89a1-1c64-461a-bf9b-a16ace5172e6)
+
+## Entrega Final
+
+Se utilizaron **Claude** y **Gemini** para poder hacer el paso a paso de las virtualizaciones y conexiones de las máquinas virtuales propuestas en la topología.
+
+- [Claude](https://claude.ai/share/cc0f3a9f-0316-4adb-a260-1afbea0ceae7)
+- [Gemini](https://gemini.google.com/share/41acdf165592)
