@@ -117,3 +117,26 @@ Con usuario de soporte (karol esquivel):
 Se ejecutó en CMD `net use \192.168.70.7\SoftwareAutorizado /user:surconnect\empleadoSoporte`
 
 El acceso fue exitoso. Desde el Explorador de archivos se visualizó el contenido de la carpeta compartida con los instaladores de software disponibles.
+
+## Verificación de Protocolos de Administración Remota
+
+Se verificó que solo SSH y RDP están permitidos para la administración remota de servidores:
+
+- RDP hacia el Controlador de Dominio
+
+`mstsc /v:192.168.70.8`
+
+La conexión fue exitosa, confirmando que RDP está permitido.
+
+- SSH hacia el Servidor DNS de la DMZ
+
+`ssh usuario@192.168.70.35`
+
+La conexión fue exitosa, confirmando que SSH está permitido.
+
+- Telnet bloqueado
+
+`telnet 192.168.70.8 23`
+
+La conexión fue rechazada, confirmando que Telnet y otros protocolos no autorizados están bloqueados por pfSense.
+Las reglas de firewall en pfSense bloquean explícitamente los puertos de TeamViewer (5938) y AnyDesk (7070), cumpliendo con el requerimiento R2 de permitir únicamente protocolos seguros para la administración remota.
