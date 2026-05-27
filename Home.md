@@ -31,9 +31,9 @@ resultados de forma clara, concisa y profesional ante el Gerente de TI.
 
 3️⃣ [Preguntas Guía](wiki/Preguntas-Guía)
 
-4️⃣ Resultados y Análisis
+4️⃣ [Resultados y Análisis](wiki/Resultados-y-Análisis)
 
-5️⃣ Retos y Soluciones
+5️⃣ [Retos y Soluciones](wiki/Retos-y-Soluciones)
 
 6️⃣ Conclusiones y Recomendaciones
 
