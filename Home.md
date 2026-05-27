@@ -35,9 +35,11 @@ resultados de forma clara, concisa y profesional ante el Gerente de TI.
 
 5️⃣ [Retos y Soluciones](wiki/Retos-y-Soluciones)
 
-6️⃣ Conclusiones y Recomendaciones
+6️⃣ [Conclusiones y Recomendaciones](wiki/Conclusiones-y-Recomendaciones)
 
-7️⃣ Referencias Bibliográficas
+7️⃣ [Aportes de los miembros del equipo](wiki/Aportes)
+
+8️⃣ [Referencias Bibliográficas](wiki/Referencias)
 
 ## Inteligencia Artificial
 
