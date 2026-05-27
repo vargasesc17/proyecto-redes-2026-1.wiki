@@ -139,3 +139,7 @@ Se desactivó temporalmente el firewall de Windows en los servidores para verifi
 `netsh advfirewall set allprofiles state off`
 
 Una vez identificados los puertos necesarios se habilitaron reglas específicas en lugar de dejar el firewall completamente desactivado. Para el ping se habilitó la regla ICMP, para SMB se habilitó Compartir archivos e impresoras, y para RDP se verificó que la regla correspondiente estuviera activa.
+
+---
+
+Hubo muchos más retos a lo largo del camino de la virtualización de esta red, pero estos fueron los más memorables y persistentes a lo largo de la ejecución.
