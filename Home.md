@@ -25,9 +25,9 @@ resultados de forma clara, concisa y profesional ante el Gerente de TI.
 
 2️⃣ Virtualización de la Red
 - [Firewall](wiki/Firewall)
-- DMZ
-- Servidores Internos
-- Empleados
+- [DMZ](wiki/DMZ)
+- [Servidores Internos](wiki/Servidores-Internos)
+- [Zona de Empleados](wiki/Zona-de-Empleados)
 
 3️⃣ Preguntas Guía
 
