@@ -24,7 +24,7 @@ resultados de forma clara, concisa y profesional ante el Gerente de TI.
 - [Equipos y Servidores de la Red](wiki/Equipos-y-Servidores)
 
 2️⃣ Virtualización de la Red
-- [Firewall]
+- [Firewall](wiki/Firewall)
 - DMZ
 - Servidores Internos
 - Empleados
